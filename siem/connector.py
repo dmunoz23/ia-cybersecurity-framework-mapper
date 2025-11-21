@@ -1,0 +1,1 @@
+def send_to_siem(data): print('Mock SIEM send:', data)

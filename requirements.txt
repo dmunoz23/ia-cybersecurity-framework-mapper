@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+pyyaml
+streamlit
+shap
+mlflow
+python-dotenv
